@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="photos/logopgb.ico">
+    <link rel="stylesheet" href="BENRO-IICTS_PENRO.css" />
+    <title>BENRO - IICTS: PENRO'S COMMUNICATION TRACKER</title>
+   
+</head>
+<body>
+  
+  <div class="header">
+    <img src="photos/logopgb.png" alt="Logo" class="logo" />
+
+
+    
+    <div class="text-group">
+      <span class="title">BUKIDNON ENVIRONMENT AND NATURAL RESOURCES OFFICE</span>
+      <span class="subtitle">INTERNAL INFORMATION COMMUNICATION TRACKING SYSTEM</span>
+    </div>
+  </div>
+
+<div class="panel">
+  
+  <h1 class = "titlehead">PENRO'S COMMUNICATION TRACKER</h1>
+
+
+
+
+
+  <div class="search-container">
+  <input
+    type="text"
+    id="searchBox"
+    placeholder="Search records..."
+    onkeyup="filterTable()"
+  />
+ 
+</div>
+
+  <div class="dataentry ">
+    
+   
+
+<div class="datatable">
+  <div class="table-container">
+  <table id="dataGrid" border="1">
+  <thead>
+    <tr>
+      <th>#</th> <!-- Serial number column -->
+      <th>SERIAL NUMBER</th>
+      <th>CLIENT</th>
+      <th>GENDER</th>
+      <th>TYPE OF DOCUMENT</th>
+      <th>DOCUMENT</th>
+      <th>OUTCOME</th>
+      <th>PERSONNEL IN-CHARGE</th>
+      <th>REMARKS</th>
+      <th>DATE RECEIVED OD</th>
+      <th>DATE ROUTED TO PENRO</th>
+      <th>DATE RELEASED PENRO</th>
+      <th>DIVISION</th>
+      <th>DATE RELEASED</th>
+      <th>FILE URL</th>
+      <th>ACTION</th>
+    </tr>
+  </thead>
+   <style>
+    /* Highlight new rows */
+    .new-row {
+      background-color: #ffff99; /* light yellow */
+      transition: background-color 3s ease;
+    }
+  </style>
+  <tbody></tbody>
+</table>
+
+
+
+<div id="viewModal" class="modal-notification">
+  <div class="modal-content">
+    <h2>Record Details</h2>
+    <div id="recordDetails"></div>
+    <button id="closeModalBtn">Close</button>
+  </div>
+</div>
+
+
+<!-- Modal for row details -->
+<div id="rowModal" class="modal-notification">
+  <div class="modal-content">
+    <h2>COMMUNICATION DETAILS</h2>
+    <div id="rowDataContainer"></div>
+    <button id="closeRowModalBtn">Close</button>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
+
+<script src="BENRO-IICTS_PENRO.js"></script> 
+
+
+</body>
+</html>
